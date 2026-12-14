@@ -1,0 +1,6 @@
+{
+  "name": "SOM LANGUAGE",
+  "description": "A global free online learning platform making education accessible to everyone around the world.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
